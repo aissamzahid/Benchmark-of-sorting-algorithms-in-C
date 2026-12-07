@@ -1,5 +1,4 @@
-# Projet-Programmation-C
-# Sorting Algorithms Benchmark
+# 📊 Sorting Algorithms Benchmark
 
 Benchmark des performances de **5 algorithmes de tri** implementes en **C**, avec visualisation des resultats en **Python** (Jupyter Notebook `plots.ipynb`).
 
@@ -7,7 +6,7 @@ Les algorithmes sont compares sur differentes tailles de tableaux et sur trois s
 
 ---
 
-## Fonctionnalites
+## ✨Fonctionnalites
 
 - 5 algorithmes de tri ecrits from scratch : selection, bulles, insertion, rapide, fusion
 - Generation de donnees avec **allocation dynamique** (`malloc` / `free`)
@@ -20,7 +19,7 @@ Les algorithmes sont compares sur differentes tailles de tableaux et sur trois s
 
 ---
 
-## Structure du projet
+## 🗂️Structure du projet
 
 ```
 .
@@ -46,7 +45,7 @@ Les algorithmes sont compares sur differentes tailles de tableaux et sur trois s
 
 ---
 
-## Algorithmes implementes
+## 🧮Algorithmes implementes
 
 | Algorithme | Aleatoire | Trie | Inverse | Memoire | Stable |
 |---|---|---|---|---|---|
@@ -65,7 +64,7 @@ Les algorithmes sont compares sur differentes tailles de tableaux et sur trois s
 
 ---
 
-## Protocole de benchmark
+## ⚙️Protocole de benchmark
 
 Le benchmark se deroule en **deux phases** :
 
@@ -96,7 +95,7 @@ Le nom du fichier CSV est construit a partir du contenu de `pc_config.txt` (espa
 
 ---
 
-## Compilation et utilisation
+## 🚀Compilation et utilisation
 
 ### Prerequis
 
@@ -208,7 +207,7 @@ Le fichier `tests/test_utils.c` teste les fonctions `is_sorted()` et `copy_array
 
 ---
 
-## Verification
+## ✅Verification
 
 Les modules `data_gen`, `sorts`, `utils` et `array_io` ont ete valides avec :
 
